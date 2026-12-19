@@ -6,7 +6,7 @@ else()
     cmake_policy(SET CMP0135 NEW)
     FetchContent_Declare(
         ZHMModSDK
-        URL https://github.com/OrfeasZ/ZHMModSDK/releases/download/${ZHMMODSDK_VER}/DevPkg-ZHMModSDK.zip
+        URL https://nightly.link/OrfeasZ/ZHMModSDK/actions/runs/48831330129/DevPkg-ZHMModSDK.zip
     )
 
     FetchContent_MakeAvailable(ZHMModSDK)
